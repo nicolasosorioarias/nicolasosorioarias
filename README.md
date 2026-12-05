@@ -1,22 +1,23 @@
 # Nicolás Osorio Arias
 
-Senior Software Engineer · Full-Stack & AI Product
+Senior Full-Stack Software Engineer · TypeScript, React, Node.js, Python
 
-I take products from idea to production, designing, building and leading them end to end, and I bring AI into them where it creates real value for the business and the people who use it.
+I build and ship web product features end to end, with performance and accessibility built in.
 
-Open to senior full-stack or AI product engineering roles (remote) · [CV](https://nicolasosorioarias.com)
+Open to senior full-stack engineering roles (remote or hybrid) · [CV](https://nicolasosorioarias.com)
 
-7+ years building product · 5 years at Blackboard Anthology on a learning platform serving 100M+ users in 70 countries · 50+ end-to-end projects
+7+ years building web products · 5 years at Blackboard (Anthology), a learning platform serving 100M+ users in 70 countries · 50+ end-to-end projects
 
-**Stack:** React · Vue · Node.js · TypeScript · Java · Python · Ruby on Rails · REST APIs · AWS · CI/CD
+**Stack:** TypeScript · JavaScript · React · Angular · Vue.js · Node.js · Java · Python · Ruby on Rails · PostgreSQL · AWS · Docker · CI/CD
 
-**AI:** Generative AI · LLM integration (Claude, OpenAI GPT) · prompt engineering · agentic development with Claude Code
+**AI:** AI-assisted development (Claude Code, GitHub Copilot) · prompt design · LLM feature prototyping (OpenAI GPT) · machine learning with scikit-learn
 
 ## Featured work
 
 - **[nicolasosorioarias.com](https://nicolasosorioarias.com)**: this site's [source](https://github.com/nicolasosorioarias/nicolasosorioarias-web). Astro, scroll-driven image sequence with AVIF/WebP and DPR/Save-Data tiers, EN/ES, Lighthouse 100 accessibility, Cloudflare Workers static assets.
-- **AI assistant for Servicios Informáticos** ([serviciosinformaticos.com.co](https://serviciosinformaticos.com.co)): end-to-end delivery of a B2B corporate site and an assistant built on Claude that answers visitors' questions from the site's own content and pre-drafts their WhatsApp message. Client code is private.
-- **AI-assisted assessment authoring (Blackboard Anthology, prototype):** built on my own initiative: a working GPT-powered feature that helps instructors generate questions, improve their texts and get suggested grading feedback. Internal, no public link.
+- **AI-assisted assessment authoring (Blackboard (Anthology), internal prototype):** a working GPT-based prototype built in the company's innovation program: question generation from course context with selectable difficulty, text enhancement and suggested grading feedback, with instructor approval before any change is applied. React integrated with existing Angular views, later handed over to another team. Internal, no public link.
+- **Easymail (Fusepong):** a shipping-management platform built and launched as the sole developer in 70 days: Ruby on Rails API with PostgreSQL, Vue.js back office, and an iOS and Android app with Cordova and Firebase.
+- **Servicios Informáticos** ([serviciosinformaticos.com.co](https://serviciosinformaticos.com.co)): corporate B2B website delivered from start to finish (requirements discovery, information architecture, design system, front end with GSAP animations and a PHP lead form) and a rules-based site assistant that routes unmatched questions to WhatsApp as leads. Client code is private.
 
 ## Links
 
